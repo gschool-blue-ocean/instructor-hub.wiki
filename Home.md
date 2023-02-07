@@ -7,3 +7,4 @@ The Instructor-Hub-2 is a web portal used by Galvanize instructors to grade stud
 ## Table of Contents
 
 * [Home](https://github.com/gschool-blue-ocean/instructor-hub-2/wiki)
+* [Application Overview](https://github.com/gschool-blue-ocean/instructor-hub-2/wiki/Application-Overview)
