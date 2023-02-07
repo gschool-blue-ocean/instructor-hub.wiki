@@ -1,4 +1,4 @@
-NOTE: This page covers all bug fixes and enhancements enacted by MCSP-16 Team 1
+NOTE: This page covers all bug fixes and enhancements enacted by MCSP-16 Team 2
 ***
 
 
